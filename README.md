@@ -1,1 +1,0 @@
-# joy-guru-cloud-kitchen
